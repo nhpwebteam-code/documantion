@@ -1,0 +1,26 @@
+{
+  "name": "docuhub-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.16",
+    "bullmq": "^5.40.0",
+    "cors": "^2.8.5",
+    "docx": "^9.1.1",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "ioredis": "^5.5.0",
+    "mongoose": "^8.10.0",
+    "multer": "^1.4.5-lts.1",
+    "pdf-lib": "^1.17.1",
+    "pptxgenjs": "^4.0.1",
+    "puppeteer-core": "^24.2.0",
+    "uuid": "^11.1.0"
+  }
+}
